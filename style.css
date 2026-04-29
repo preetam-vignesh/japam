@@ -1,0 +1,490 @@
+/* =======================
+   RESET + BASE
+======================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  text-align: center;
+  color: #222;
+  min-height: 100vh;
+  font-size: 16px;
+}
+
+/* =======================
+   PAGE BACKGROUNDS
+======================= */
+
+.page-index {
+  background: linear-gradient(120deg, #ffecd2, #fcb69f, #a1c4fd);
+}
+
+.page-future {
+  background: linear-gradient(120deg, #ff4e50, #f9d423);
+}
+
+.page-completed {
+  background: linear-gradient(120deg, #43cea2, #185a9d);
+}
+
+.page-money {
+  background: linear-gradient(120deg, #0157ac, #00a6ed);
+}
+
+/* =======================
+   HEADINGS (IMPORTANT FIX)
+======================= */
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+  margin: 15px 0;
+}
+
+/* =======================
+   NAVIGATION
+======================= */
+
+.nav {
+  margin-top: 20px;
+}
+
+.nav a {
+  display: inline-block;
+  margin: 8px;
+  padding: 14px 18px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 500;
+  color: white;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+
+  transition: all 0.25s ease;
+}
+
+/* 🔥 HOVER EFFECT */
+.nav a:hover {
+  transform: translateY(-3px) scale(1.05);
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* 🔥 CLICK (PRESS EFFECT) */
+.nav a:active {
+  transform: translateY(0px) scale(0.98);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* =======================
+   CENTER MENU (INDEX FIXED BIG)
+======================= */
+
+.center-menu {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: min(92vw, 450px);
+  background: rgba(255, 255, 255, 0.95);
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+.menu-btn {
+  position: relative;
+  display: block;
+  margin: 14px 0;
+  padding: 18px;
+  font-size: 20px;
+  font-weight: 700;
+
+  text-decoration: none;
+  color: white;
+  border-radius: 16px;
+
+  overflow: hidden;
+  cursor: pointer;
+
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+/* hover lift */
+.menu-btn:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* 🔥 animated liquid layer */
+.menu-btn::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.25),
+    transparent 60%
+  );
+
+  opacity: 0;
+}
+
+.menu-btn:hover::before {
+  opacity: 1;
+  animation: liquidMove 1.2s ease-in-out infinite;
+}
+
+@keyframes liquidMove {
+  0% {
+    transform: translate(-10%, -10%) scale(1);
+  }
+  50% {
+    transform: translate(10%, 10%) scale(1.2);
+  }
+  100% {
+    transform: translate(-10%, -10%) scale(1);
+  }
+}
+
+/* =======================
+   CARDS
+======================= */
+
+.card {
+  width: min(92vw, 450px);
+  margin: 20px auto;
+  padding: 18px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* =======================
+   FORM
+======================= */
+
+.form-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.form-row label {
+  width: 40%;
+  font-weight: 700;
+}
+
+.form-row input {
+  width: 60%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* =======================
+   LIST ITEMS
+======================= */
+
+li {
+  list-style: none;
+  margin: 12px 0;
+  padding: 14px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.item-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.item-row:last-child {
+  border-bottom: none;
+}
+
+/* =======================
+   BUTTONS (BIG FIX FOR MOBILE)
+======================= */
+
+.btn-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.card button {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+
+  background: linear-gradient(135deg, #02c95c, #4bfc57);
+  color: white;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+
+  transition: all 0.25s ease;
+}
+
+/* 🔥 HOVER EFFECT */
+.card button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+  filter: brightness(1.1);
+}
+
+/* 🔥 CLICK / PRESS EFFECT */
+.card button:active {
+  transform: translateY(0px) scale(0.97);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  filter: brightness(0.95);
+}
+
+.card .money {
+  background: linear-gradient(135deg, #170aa8, #4f83f5);
+}
+
+button {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* edit */
+button:nth-child(1) {
+  background: #00c6ff;
+  color: white;
+}
+
+/* delete */
+button:nth-child(2) {
+  background: #ff4b2b;
+  color: white;
+}
+
+/* =======================
+   WARNING
+======================= */
+
+.warning {
+  margin: 10px;
+  color: red;
+  font-weight: 700;
+
+  display: inline-block;
+  animation: warningPulse 1.5s infinite ease-in-out;
+}
+
+/* 🔥 breathing / hover-like effect */
+@keyframes warningPulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 0.85;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* =======================
+   POPUP
+======================= */
+
+#popupBox {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: min(92vw, 360px);
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  display: none;
+  z-index: 1000;
+
+  animation: popupFloat 2s infinite ease-in-out;
+}
+
+/* 🔥 smooth floating effect */
+@keyframes popupFloat {
+  0% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    transform: translate(-50%, -52%) scale(1.02);
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+/* =======================
+   MOBILE FINAL BOOST
+======================= */
+
+@media (max-width: 768px) {
+  body {
+    font-size: 20px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-size: 2.4rem;
+  }
+
+  .menu-btn {
+    font-size: 24px;
+    padding: 20px;
+  }
+
+  button {
+    font-size: 18px;
+    padding: 16px;
+  }
+}
+
+/* =======================
+   MOBILE RESPONSIVE (FINAL CLEAN)
+======================= */
+
+@media (max-width: 768px) {
+  /* 🔥 FULL WIDTH LAYOUT */
+  body {
+    font-size: 18px;
+    padding: 10px;
+  }
+
+  /* 🔥 HEADINGS CLEAR & BIG */
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  h2 {
+    font-size: 1.9rem;
+  }
+
+  h3 {
+    font-size: 1.6rem;
+  }
+
+  /* 🔥 NAVIGATION (STACKED BUTTONS) */
+  .nav a {
+    display: block;
+    width: 90%;
+    margin: 10px auto;
+    font-size: 18px;
+    padding: 14px;
+  }
+
+  /* 🔥 CENTER MENU FIX (NO ABSOLUTE CENTER FOR MOBILE) */
+  .center-menu {
+    position: static;
+    transform: none;
+    width: 95%;
+    margin: 40px auto;
+    padding: 25px;
+  }
+
+  /* 🔥 MENU BUTTONS BIGGER */
+  .menu-btn {
+    font-size: 22px;
+    padding: 18px;
+  }
+
+  /* 🔥 CARDS FULL WIDTH */
+  .card {
+    width: 95%;
+    margin: 15px auto;
+    padding: 16px;
+  }
+
+  /* 🔥 FORM STACK (VERY IMPORTANT) */
+  .form-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .form-row label {
+    width: 100%;
+    margin-bottom: 6px;
+    font-size: 16px;
+  }
+
+  .form-row input {
+    width: 100%;
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  /* 🔥 LIST ITEMS CLEAN */
+  li {
+    font-size: 16px;
+    padding: 14px;
+  }
+
+  .item-row {
+    flex-direction: column;
+    align-items: flex-start;
+    font-size: 15px;
+    gap: 3px;
+  }
+
+  /* 🔥 BUTTONS FULL WIDTH (BIG TOUCH TARGET) */
+  .btn-row {
+    flex-direction: column;
+  }
+
+  button,
+  .card button {
+    width: 100%;
+    font-size: 17px;
+    padding: 14px;
+  }
+
+  /* 🔥 POPUP FULL WIDTH */
+  #popupBox {
+    width: 95%;
+    font-size: 16px;
+  }
+
+  /* 🔥 WARNING TEXT CLEAR */
+  .warning {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" content="width=device-width" , initial-scale="1.0" />
+    <title>Money Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#667eea" />
+  </head>
+
+  <body class="page-money">
+    <h2>💰 Money Tracker</h2>
+
+    <div class="nav">
+      <a href="index.html">🏠 Home</a>
+    </div>
+
+    <!-- 🔽 FILTER SECTION -->
+    <div class="card">
+      <h3>📅 Filter by Month</h3>
+
+      <div class="form-row">
+        <label>Month:</label>
+        <select id="monthSelect"></select>
+      </div>
+
+      <div class="form-row">
+        <label>Year:</label>
+        <select id="yearSelect"></select>
+      </div>
+
+      <button class="money" onclick="showSelectedMonth()">🔍 Show</button>
+    </div>
+
+    <!-- 📊 LIST -->
+    <div class="card">
+      <h3>📋 Income Details</h3>
+      <ul id="moneyList"></ul>
+    </div>
+
+    <!-- 💰 MONTHLY TOTAL -->
+    <div class="card">
+      <h3>📊 Monthly Income</h3>
+      <p id="monthlyTotal">₹0</p>
+    </div>
+
+    <!-- 💰 OVERALL TOTAL -->
+    <div class="card">
+      <h3>🌍 Total Income (All Time)</h3>
+      <p id="overallTotal">₹0</p>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

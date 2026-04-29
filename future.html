@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" content="width=device-width" , initial-scale="1.0" />
+    <title>Future Japam</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#667eea" />
+  </head>
+  <body class="page-future">
+    <h2>📅 Future Japam</h2>
+
+    <div class="nav">
+      <a href="index.html">🏠 Home</a>
+    </div>
+
+    <div id="warningBox" class="warning"></div>
+
+    <div class="card">
+      <h3>Add Japam</h3>
+
+      <div class="form-row">
+        <label>Date:</label><input type="date" id="dateInput" />
+      </div>
+      <div class="form-row">
+        <label>Time:</label><input type="time" id="timeInput" />
+      </div>
+      <div class="form-row">
+        <label>Place:</label><input type="text" id="placeInput" />
+      </div>
+      <div class="form-row">
+        <label>Area:</label><input type="text" id="areaInput" />
+      </div>
+      <div class="form-row">
+        <label>Told by:</label><input type="text" id="toldByInput" />
+      </div>
+      <div class="form-row">
+        <label>Main:</label><input type="text" id="mainPersonInput" />
+      </div>
+
+      <button onclick="addTask()">➕ Add</button>
+    </div>
+
+    <div class="card">
+      <h3>Upcoming Japam</h3>
+      <ul id="futureList"></ul>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

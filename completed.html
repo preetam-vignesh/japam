@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" content="width=device-width" , initial-scale="1.0" />
+    <title>Completed Japam</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#667eea" />
+  </head>
+  <body class="page-completed">
+    <h2>✅ Completed Japam</h2>
+
+    <div class="nav">
+      <a href="index.html">🏠 Home</a>
+    </div>
+
+    <div class="card">
+      <h3>Add Completed Japam</h3>
+
+      <div class="form-row">
+        <label>Date:</label><input type="date" id="c_date" />
+      </div>
+      <div class="form-row">
+        <label>Time:</label><input type="time" id="c_time" />
+      </div>
+      <div class="form-row">
+        <label>Place:</label><input type="text" id="c_place" />
+      </div>
+      <div class="form-row">
+        <label>Area:</label><input type="text" id="c_area" />
+      </div>
+      <div class="form-row">
+        <label>Told by:</label><input type="text" id="c_toldBy" />
+      </div>
+      <div class="form-row">
+        <label>Main:</label><input type="text" id="c_main" />
+      </div>
+      <div class="form-row">
+        <label>Money:</label><input type="number" id="c_money" />
+      </div>
+
+      <button onclick="addCompleted()">➕ Add</button>
+    </div>
+
+    <div class="card">
+      <ul id="completedList"></ul>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

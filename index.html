@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" content="width=device-width" , initial-scale="1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#667eea" />
+  </head>
+
+  <body class="page-index">
+    <h1>📊 Daily Japam Dashboard</h1>
+
+    <!-- 🔥 CENTER MENU -->
+    <div class="center-menu">
+      <a class="menu-btn" href="future.html">📅 Future Japam</a>
+      <a class="menu-btn" href="completed.html">✅ Completed Japam</a>
+      <a class="menu-btn" href="money.html">💰 Money Tracker</a>
+    </div>
+
+    <!-- 🔔 POPUP -->
+    <div
+      id="popupBox"
+      style="
+        display: none;
+        position: fixed;
+        top: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: white;
+        border: 2px solid red;
+        padding: 15px;
+        width: 300px;
+        box-shadow: 0 0 10px black;
+        z-index: 1000;
+      "
+    ></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
